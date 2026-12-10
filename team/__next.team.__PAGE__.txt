@@ -1,5 +1,23 @@
-1:"$Sreact.fragment"
-2:I[4919,["/_next/static/chunks/019y5sdtmswn3.js","/_next/static/chunks/029w73vi9khoh.js"],"OutletBoundary"]
-3:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","section",null,{"className":"min-h-screen flex items-center pt-20","children":["$","div",null,{"className":"max-w-7xl mx-auto px-6 py-20","children":[["$","h1",null,{"className":"text-5xl md:text-7xl font-black mb-8 leading-[0.9] tracking-tighter uppercase","children":["Nuestro ",["$","span",null,{"className":"text-primary","children":"Equipo"}]]}],["$","p",null,{"className":"md:text-xl text-white font-light mb-12 max-w-2xl leading-relaxed","children":"Próximamente conocerás al equipo detrás de CUCEI.DEV"}]]}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"lKkYwKM03vJLga8tsk1WK"}
-4:null
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1p7j8uy3nfap0.js"
+4:I[34593,["$3"],"default"]
+5:I[49540,["$3"],"default"]
+a:I[33740,["$3"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[33740,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[33740,["$3"],"$10"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"min-h-screen flex items-center pt-20","children":["$","div",null,{"className":"max-w-7xl mx-auto px-6 py-20","children":[["$","h1",null,{"className":"text-5xl md:text-7xl font-black mb-8 leading-[0.9] tracking-tighter uppercase","children":["Nuestro ",["$","span",null,{"className":"text-primary","children":"Equipo"}]]}],["$","p",null,{"className":"md:text-xl text-white font-light mb-12 max-w-2xl leading-relaxed","children":"Próximamente conocerás al equipo detrás de CUCEI.DEV"}]]}]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
+1:[["children",{"s":"team","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CUCEI.DEV"}],["$","meta","1",{"name":"description","content":"Comunidad independiente de desarrollo tecnológico de los alumnos de CUCEI, Universidad de Guadalajara."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@12","v":null,"s":"$8"}},"u":"$@13","b":"aevm0yD1VTtLbsRicAeNH"}
+c:null
+13:true
+8:300
+8:C
+6:"$undefined"
+12:"$undefined"
+d:"$undefined"
